@@ -48,31 +48,209 @@
     }
   ],
   "x_accounts": [
-    { "name": "Andrej Karpathy", "handle": "karpathy" },
-    { "name": "Swyx", "handle": "swyx" },
-    { "name": "Josh Woodward", "handle": "joshwoodward" },
-    { "name": "Boris Cherny", "handle": "bcherny" },
-    { "name": "Thibault Sottiaux", "handle": "thsottiaux" },
-    { "name": "Peter Yang", "handle": "petergyang" },
-    { "name": "Nan Yu", "handle": "thenanyu" },
-    { "name": "Madhu Guru", "handle": "realmadhuguru" },
-    { "name": "Amanda Askell", "handle": "AmandaAskell" },
-    { "name": "Cat Wu", "handle": "_catwu" },
-    { "name": "Thariq", "handle": "trq212" },
-    { "name": "Google Labs", "handle": "GoogleLabs" },
-    { "name": "Amjad Masad", "handle": "amasad" },
-    { "name": "Guillermo Rauch", "handle": "rauchg" },
-    { "name": "Alex Albert", "handle": "alexalbert__" },
-    { "name": "Aaron Levie", "handle": "levie" },
-    { "name": "Ryo Lu", "handle": "ryolu_" },
-    { "name": "Garry Tan", "handle": "garrytan" },
-    { "name": "Matt Turck", "handle": "mattturck" },
-    { "name": "Zara Zhang", "handle": "zarazhangrui" },
-    { "name": "Nikunj Kothari", "handle": "nikunj" },
-    { "name": "Peter Steinberger", "handle": "steipete" },
-    { "name": "Dan Shipper", "handle": "danshipper" },
-    { "name": "Aditya Agarwal", "handle": "adityaag" },
-    { "name": "Sam Altman", "handle": "sama" },
-    { "name": "Claude", "handle": "claudeai" }
+    {
+      "name": "Andrej Karpathy",
+      "handle": "karpathy"
+    },
+    {
+      "name": "Swyx",
+      "handle": "swyx"
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward"
+    },
+    {
+      "name": "Boris Cherny",
+      "handle": "bcherny"
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux"
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang"
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu"
+    },
+    {
+      "name": "Cat Wu",
+      "handle": "_catwu"
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212"
+    },
+    {
+      "name": "Google Labs",
+      "handle": "GoogleLabs"
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad"
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg"
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "ryolu_"
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan"
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui"
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete"
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper"
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama"
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai"
+    },
+    {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru"
+    },
+    {
+      "name": "Amanda Askell",
+      "handle": "AmandaAskell"
+    },
+    {
+      "name": "Alex Albert",
+      "handle": "alexalbert__"
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie"
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck"
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj"
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag"
+    },
+    {
+      "name": "Ethan Mollick",
+      "handle": "emollick"
+    },
+    {
+      "name": "Sebastian Raschka",
+      "handle": "rasbt"
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "simonw"
+    },
+    {
+      "name": "数字生命卡兹克",
+      "handle": "Khazix0918"
+    },
+    {
+      "name": "DeepSeek",
+      "handle": "deepseek_ai"
+    },
+    {
+      "name": "Qwen",
+      "handle": "Alibaba_Qwen"
+    },
+    {
+      "name": "Kimi",
+      "handle": "Kimi_Moonshot"
+    },
+    {
+      "name": "Z.ai",
+      "handle": "Zai_org"
+    },
+    {
+      "name": "MiniMax",
+      "handle": "MiniMax_AI"
+    },
+    {
+      "name": "ByteDance Seed",
+      "handle": "ByteDanceSeed_"
+    },
+    {
+      "name": "Xiaomi MiMo",
+      "handle": "XiaomiMiMo"
+    },
+    {
+      "name": "宝玉",
+      "handle": "dotey"
+    },
+    {
+      "name": "归藏",
+      "handle": "op7418"
+    },
+    {
+      "name": "向阳乔木",
+      "handle": "vista8"
+    },
+    {
+      "name": "Eugene Yan",
+      "handle": "eugeneyan"
+    },
+    {
+      "name": "Chip Huyen",
+      "handle": "chipro"
+    },
+    {
+      "name": "肖涵 Han Xiao",
+      "handle": "hxiao"
+    },
+    {
+      "name": "Hamel Husain",
+      "handle": "HamelHusain"
+    },
+    {
+      "name": "Pieter Levels",
+      "handle": "levelsio"
+    },
+    {
+      "name": "Tony Dinh",
+      "handle": "tdinh_me"
+    },
+    {
+      "name": "Marc Lou",
+      "handle": "marc_louvion"
+    },
+    {
+      "name": "刘小排",
+      "handle": "bourneliu66"
+    },
+    {
+      "name": "哥飞",
+      "handle": "gefei55"
+    },
+    {
+      "name": "赵纯想",
+      "handle": "chunxiangai"
+    },
+    {
+      "name": "Yihui",
+      "handle": "yihui_indie"
+    }
   ]
 }
