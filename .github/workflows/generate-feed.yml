@@ -2,8 +2,8 @@ name: Generate Feeds
 
 on:
   schedule:
-    # All feeds (tweets, podcasts, blogs): once daily at 23:17 UTC = 07:17 HKT, before 08:30 morning digest
-    - cron: '17 23 * * *'
+    # All feeds (tweets, podcasts, blogs): once daily at 18:17 UTC = 02:17 HKT next day, scheduled early to offset GitHub schedule delays (observed 3.5-5.4h) so feeds are updated before the 08:30 HKT morning digest
+    - cron: '17 18 * * *'
   workflow_dispatch:
     inputs:
       mode:
